@@ -1,0 +1,23 @@
+# --- .gitignore ---
+
+# 1. 绝对不能上传的环境变量文件
+.env
+.env.local
+
+# 2. Python 缓存文件 (垃圾文件)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. 虚拟环境 (如果你在项目里创建了 venv)
+venv/
+.venv/
+env/
+
+# 4. 本地数据 (比如下载的几百兆的财报 PDF，不建议传 Git)
+data/reports/
+*.pdf
+*.log
+
+# 5. 系统文件
+.DS_Store

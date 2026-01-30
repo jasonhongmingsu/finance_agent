@@ -1,0 +1,17 @@
+# --- 核心框架 ---
+langchain==0.3.0
+langchain-core==0.3.0
+langchain-openai==0.2.0
+langgraph==0.2.0
+
+# --- 工具与数据源 ---
+yfinance==0.2.40      # 雅虎财经数据
+tavily-python==0.5.0  # 专为Agent设计的搜索工具 (推荐注册免费版)
+duckduckgo-search==6.2.0 # 备用免费搜索
+
+# --- 基础设施 ---
+python-dotenv==1.0.1  # 环境变量管理
+pydantic==2.8.0       # 数据验证
+fastapi==0.112.0      # Web API 接口
+uvicorn==0.30.0       # 服务器
+streamlit==1.37.0     # 前端 Demo (可选)
